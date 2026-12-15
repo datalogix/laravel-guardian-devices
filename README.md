@@ -6,7 +6,7 @@
 composer require datalogix/laravel-guardian-devices
 ```
 
-Installation, options and pages: **[docs](docs/devices.md)**
+Documentation: **[docs](docs/devices.md)**
 
 ## Testing
 
