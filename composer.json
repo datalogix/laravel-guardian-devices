@@ -39,13 +39,6 @@
             "options": {
                 "symlink": true
             }
-        },
-        {
-            "type": "path",
-            "url": "../{tallkit}",
-            "options": {
-                "symlink": true
-            }
         }
     ],
     "autoload": {
