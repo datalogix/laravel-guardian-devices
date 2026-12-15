@@ -7,7 +7,7 @@
     "scripts": {
         "format": "npm run prettier -- --write",
         "lint": "npm run prettier -- --check",
-        "prettier": "prettier package.json .prettierrc README.md"
+        "prettier": "prettier package.json .prettierrc README.md \"docs/**/*.md\""
     },
     "devDependencies": {
         "prettier": "^3.9.10",
