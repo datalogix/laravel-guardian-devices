@@ -1,0 +1,17 @@
+{
+    "private": true,
+    "type": "module",
+    "engines": {
+        "node": "^22.22.2 || ^24.15.0 || >=26"
+    },
+    "scripts": {
+        "format": "npm run prettier -- --write",
+        "lint": "npm run prettier -- --check",
+        "prettier": "prettier package.json .prettierrc README.md"
+    },
+    "devDependencies": {
+        "prettier": "^3.9.10",
+        "prettier-plugin-blade": "^3.3.3",
+        "prettier-plugin-tailwindcss": "^0.8.1"
+    }
+}
