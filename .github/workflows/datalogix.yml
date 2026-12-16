@@ -15,13 +15,10 @@ jobs:
     uses: datalogix/workflows/.github/workflows/package.yml@v2
     secrets: inherit
     # The lowest versions composer.json allows, so prefer-lowest tests the minimums it declares.
+    # Livewire is optional: a variant runs the unit tests without it, as a fortress with features can't boot.
     with:
       laravel: '["^12.71", "^13.40"]'
-      exclude: |
+      variants: |
         [
-          {"laravel": "^13.40", "php": "8.2"},
-          {"laravel": "^12.71", "php": "8.6"},
-          {"stability": "prefer-lowest", "php": "8.4"},
-          {"stability": "prefer-lowest", "php": "8.5"},
-          {"stability": "prefer-lowest", "php": "8.6"}
+          {"name": "no-livewire", "remove": "livewire/livewire", "args": "--exclude-group=livewire tests/Unit", "lowest": true}
         ]
