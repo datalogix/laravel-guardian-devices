@@ -14,7 +14,7 @@ npm run lint                                   # Prettier (checking package.json
 ```
 
 - The core comes from `../laravel-guardian` through a symlinked path repository; without that folder, as in CI, from Packagist. A change the plugin needs from the core is made in `../laravel-guardian`, never worked around here.
-- CI: `.github/workflows/datalogix.yml` calls the shared `datalogix/workflows` package pipeline; `.github/workflows/tests.yml` calls the core's `plugin.yml` with every input off.
+- CI: `.github/workflows/datalogix.yml` calls the shared `datalogix/workflows` package pipeline, with `variants` (the tests without Livewire); `.github/workflows/tests.yml` calls the core's `plugin.yml` with both inputs off.
 - The npm scripts need Node ^22.22.2, ^24.15.0 or 26+ (`engines.node`).
 
 ## Tests
